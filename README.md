@@ -81,6 +81,7 @@ Reject any server that fails more checks than the allowed limit.
 go install github.com/nil0x42/dnsanity@latest   # go 1.21+ needed
 dnsanity --help                                 # show help
 dnsanity -list "untrustedDNS.txt" -o "out.txt"  # basic usage
+dnsanity -list <(curl -sL https://public-dns.info/nameservers.txt) -o "out.txt"  # validate a public DNS list
 ```
 
 <br>
